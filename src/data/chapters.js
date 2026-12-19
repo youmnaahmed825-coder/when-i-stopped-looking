@@ -1,0 +1,125 @@
+// All story text lives here. Edit freely; the site updates automatically.
+// Narration audio: to use recorded voice instead of the browser voice, drop files named
+// public/audio/narration/<id>.mp3 (ids below: intro, july, august, winterbane, different,
+// faith, return, distance, ending). If a file exists it is used automatically.
+
+export const chapters = [
+  {
+    id: 'intro',
+    nav: 'Title',
+    kicker: '',
+    title: 'WHEN I STOPPED LOOKING',
+    mood: 'golden',
+    narration: [],
+  },
+  {
+    id: 'july',
+    nav: 'July',
+    kicker: 'Chapter One',
+    title: 'July: The Silence',
+    mood: 'cold',
+    narration: [
+      'July. I never thought a single month could change the way I looked at people.',
+      'Someone I trusted with almost everything had let me down.',
+      "And when I finally asked for the truth, I didn't find it.",
+      "So I became quiet. I stopped explaining. I just wanted somewhere my thoughts couldn't follow me.",
+    ],
+  },
+  {
+    id: 'august',
+    nav: 'August',
+    kicker: 'Chapter Two',
+    title: 'August: Another World',
+    mood: 'winter',
+    narration: [
+      'By August, I needed somewhere else to be.',
+      "Somewhere my thoughts couldn't follow me.",
+      'I opened a game. Wizard101.',
+      "I wasn't looking for friendship, love, or anything meaningful.",
+      'I just wanted to play.',
+    ],
+  },
+  {
+    id: 'winterbane',
+    nav: 'Winterbane',
+    kicker: 'Chapter Three',
+    title: 'Winterbane Dungeon',
+    mood: 'meeting',
+    narration: [
+      'And somehow, inside a place called Winterbane Dungeon, I met someone I never expected.',
+    ],
+    dialogue: [
+      { who: 'Abdurrahman', line: "There's a song I want you to listen to. Search for it on YouTube." },
+      { who: 'Youmna', line: 'A song? Why?' },
+      { who: 'Abdurrahman', line: 'Just look it up.' },
+    ],
+    after: 'Day after day, the same dungeon, the same quiet laughter — two strangers slowly becoming familiar.',
+  },
+  {
+    id: 'different',
+    nav: 'Something Different',
+    kicker: 'Chapter Four',
+    title: 'Something Different',
+    mood: 'warm',
+    narration: [
+      'At first, he was just a friend.',
+      'But slowly, I started noticing something different.',
+      'For the first time, I was experiencing the kind of care I had spent so much time giving to others.',
+      'I was learning what it felt like to be genuinely appreciated.',
+    ],
+  },
+  {
+    id: 'faith',
+    nav: 'A Journey of Faith',
+    kicker: 'Chapter Five',
+    title: 'A Journey of Faith',
+    mood: 'spiritual',
+    narration: [
+      'Somewhere along the way, our conversations became deeper.',
+      'He began exploring Islam, not simply because of me, but because of his own growing conviction.',
+      'And eventually, he made a decision that would become an important part of his life.',
+    ],
+    note: 'His path was his own: reading, asking, sitting quietly with his questions.',
+  },
+  {
+    id: 'return',
+    nav: 'Finding My Way Back',
+    kicker: 'Chapter Six',
+    title: 'Finding My Way Back',
+    mood: 'spiritual',
+    narration: [
+      'Somehow, I was finding my way back, too.',
+      'Back to prayer. Back to the Quran. Back to making dua.',
+      'Even if I could only read half a page some days.',
+      'I started asking Allah for what was best.',
+      "If this was good for me, may He bring it closer. And if it wasn't, may He turn it away from me.",
+    ],
+    practices: ['Prayer', 'Quran', 'Dua', 'Dhikr'],
+  },
+  {
+    id: 'distance',
+    nav: 'Two Countries',
+    kicker: 'Chapter Seven',
+    title: 'Two Countries, One Hope',
+    mood: 'dusk',
+    narration: [
+      "Life wasn't suddenly simple.",
+      "There were miles between us, different countries, difficult arrangements, and questions we couldn't answer yet.",
+      'But every time something seemed complicated, a way forward sometimes appeared.',
+      'And every day, I found myself saying the same words:',
+      "Insha'Allah.",
+    ],
+  },
+  {
+    id: 'ending',
+    nav: 'To Be Continued',
+    kicker: 'The Story Is Still Being Written',
+    title: 'The Story Is Still Being Written',
+    mood: 'sunset',
+    narration: [
+      "I don't know when the day will come.",
+      "I don't know how everything will unfold.",
+      'But for now, I have a prayer in my heart, hope in my soul, and one word I keep saying...',
+    ],
+  },
+]
